@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+編集、追記自由です！
